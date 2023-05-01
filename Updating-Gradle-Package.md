@@ -4,7 +4,7 @@
 * `sdk install <version>`
 * `sdk use <version>`
 
-2. Make sure to bump the version numbers in `FanMaker/build.gradle` for both the `versionName` and `getVersionName`.
+2. Make sure to bump the version numbers in `FanMaker/build.gradle` for both the `versionName` and `getVersionName`. As well as the `X-FanMaker-SDK-Version` sent in `FanMaker/src/main/java/fanmaker/sdk/FanMakerSDKWebview.kt` and `FanMaker/src/main/java/fanmaker/sdk/FanMakerSDKWebviewFragment.kt`
 
 3. `cd FanMaker`
 
