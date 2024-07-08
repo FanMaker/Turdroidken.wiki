@@ -6,9 +6,13 @@
 
 2. Make sure to bump the version numbers in `FanMaker/build.gradle` for both the `versionName` and `getVersionName`. 
 
+In versions < 2.0.0
 As well as the `X-FanMaker-SDK-Version` sent in:
  * `FanMaker/src/main/java/fanmaker/sdk/FanMakerSDKWebview.kt`
  * `FanMaker/src/main/java/fanmaker/sdk/FanMakerSDKWebviewFragment.kt`
+
+In versions >= 2.0.0
+Update the `var version: String = "x.x.x"` in the `FanMaker/src/main/java/fanmaker/sdk/FanMakerSDK.kt`
 
 Finally the `com.fanmaker.sdk:fanmaker:<x.x.x>` in app/build.gradle.
 
