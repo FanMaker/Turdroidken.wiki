@@ -16,8 +16,6 @@ Update the `var version: String = "x.x.x"` in the `FanMaker/src/main/java/fanmak
 
 Finally the `com.fanmaker.sdk:fanmaker:<x.x.x>` in app/build.gradle.
 
-3. `cd FanMaker`
+3. Run `./gradlew :FanMaker:build`
 
-4. Run `gradle build`
-
-5. Run `gradle publish`
+4. Run `./gradlew :FanMaker:publish`
